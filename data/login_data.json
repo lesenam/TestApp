@@ -1,0 +1,20 @@
+[
+  {
+    "username": "liang",
+    "password": "Li@251549",
+    "expected_result": "格式错误",
+    "img": "login_username_error"
+  },
+  {
+    "username": "dingcaoliang@163.com",
+    "password": "Li@251555",
+    "expected_result": "密码错误",
+    "img": "login_password_error"
+  },
+   {
+    "username": "dingcaoliang@163.com",
+    "password": "Li@251549",
+    "expected_result": "用户",
+    "img": "login_success"
+  }
+]

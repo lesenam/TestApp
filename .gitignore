@@ -1,0 +1,44 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+
+# pytest 缓存
+.pytest_cache/
+
+# Allure 测试报告
+allure-results/
+allure-report/
+report/
+
+# 日志和截图
+logs/
+*.log
+screenshots/
+failed_screenshots/
+
+# 敏感配置（如果有）
+config_local.py
+secrets.py
+.env
+
+# 临时文件
+temp/
+tmp/
+*.tmp
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+app/
